@@ -1,0 +1,21 @@
+README.md
+  s_0ed4f80fcfd1e6::t_4d26d967306354 1,3
+assets/townstats.svg
+  s_0ed4f80fcfd1e6::t_4d26d967306354 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "43591b47147519f46d6e2a18bbd7f4c5c85a7311",
+  "prompts": {},
+  "sessions": {
+    "s_0ed4f80fcfd1e6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f2846af9-cba6-4aaf-a9e6-d4d7caaa2748",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "c2nprds <c2nprds@gmail.com>"
+    }
+  }
+}
